@@ -1,0 +1,13 @@
+name: FlaronmcSpawner
+main: net.flaronmc.spawner.FlaronSpawner
+version: ${project.version}
+api-version: '1.20'
+softdepend: [Essentials, ZShop]
+commands:
+  spawnergive:
+    description: Give stackable spawners
+    usage: /spawnergive <player> <pig|cow|zombie|skeleton|blaze|irongolem> [amount]
+    permission: flaronspawner.admin
+permissions:
+  flaronspawner.admin:
+    default: op
